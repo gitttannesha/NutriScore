@@ -26,11 +26,18 @@ var/
 .installed.cfg
 *.egg
 
+# Python virtual environments
+venv/
+.venv/
+
 # Node
 node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Runtime logs
+*.log
 
 # Environment variables
 .env
@@ -48,3 +55,7 @@ yarn-error.log*
 # OS
 .DS_Store
 Thumbs.db 
+
+# Next.js build output
+.next/
+out/
