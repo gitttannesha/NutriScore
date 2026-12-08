@@ -26,13 +26,9 @@ NutriScore is an innovative web application that provides personalized health sc
 
 ### Installation
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/iamMohSami/nutrifyMe.git
-   cd nutrifyMe
-   ```
 
-2. **Set up the Backend**
+
+1. **Set up the Backend**
    ```bash
    # Create and activate virtual environment
    python -m venv venv
@@ -46,7 +42,7 @@ NutriScore is an innovative web application that provides personalized health sc
    python app.py
    ```
 
-3. **Set up the Frontend**
+2. **Set up the Frontend**
    ```bash
    cd nextjs-frontend
    
@@ -61,7 +57,7 @@ NutriScore is an innovative web application that provides personalized health sc
    yarn dev
    ```
 
-4. **Access the Application**
+3. **Access the Application**
    - Frontend: http://localhost:3000
    - Backend API: http://localhost:5000
 
@@ -125,17 +121,6 @@ Our machine learning model achieves:
 - R² Score: 0.83
 - Mean Absolute Error: < 5 points
 
-## 🤝 Contributing
-
-We welcome contributions! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
-
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 👥 Authors
-
-- **Mohammed Sami** - *Initial work* - [iamMohSami](https://github.com/iamMohSami)
 
 ## 🙏 Acknowledgments
 
@@ -143,12 +128,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - The open-source community for various tools and libraries
 - All contributors and users of NutriScore
 
-## 📞 Support
 
-For support, please:
-1. Check the [Issues](https://github.com/iamMohSami/nutrifyMe/issues) section
-2. Create a new issue if your problem isn't already listed
-3. Contact the maintainers for urgent issues
 
 ---
 
